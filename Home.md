@@ -2,7 +2,7 @@ Thank you for your interest in the Android SPAAM software. The aim of this proje
 
 
 # Introduction
-
+The goal of calibrating an OST head-mounted display (HMD) is to create a projection matrix for use in the graphics pipeline that will create a perspectively correct view for the user looking through the device.
 
 
 # Calibration Procedure
