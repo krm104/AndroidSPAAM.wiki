@@ -6,7 +6,7 @@ The goal of calibrating an OST head-mounted display (HMD) is to create a project
 
 
 # Project Setup and Program Use
-See the Readme.md file for complete instructions on importing this code into the Eclipse IDE and usage of the program on the Moverio device.
+See the [README.md](README.md) file for complete instructions on importing this code into the Eclipse IDE and usage of the program on the Moverio device.
 
 
 # Calibration Procedure
